@@ -67,7 +67,7 @@ const PROVIDERS = {
     id: 'tophim',
     name: 'Tophim (Motchill)',
     prefix: 'tp_',
-    apiUrl: process.env.TOPHIM_API_URL || 'https://tophim.hair/api/servers',
+    apiUrl: process.env.TOPHIM_API_URL || 'https://tophim.hair/api',
     referer: 'https://tophim.hair/',
     enabled: ENABLED_LIST ? ENABLED_LIST.includes('tophim') : true,
     proxy: false
